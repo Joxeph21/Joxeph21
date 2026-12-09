@@ -124,7 +124,7 @@
 
 <div align="center">
   <a href="https://open.spotify.com">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31kdsi5kojl6bg7brnst3k5gxp2i&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&bar_color=39d353&bar_color_cover=false" alt="What Joseph is listening to on Spotify" />
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31kdsi5kojl6bg7brnst3k5gxp2i&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&interchange=false&bar_color=39d353&bar_color_cover=false&v=2" alt="What Joseph is listening to on Spotify" />
   </a>
   <br/>
   <sub>The soundtrack to whatever I'm shipping right now. 🎶</sub>
